@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+   <nav class="navbar">
+  <div class="logo">Export</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="delivery.html">Delivery</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="contact-container">
+  <div class="quote-card">
+    <h1 class="get-in-touch">Get in Touch</h1>
+    <p>Have questions or need assistance? We're here to help! Fill out the form below to reach our team, and we'll get back to you as soon as possible.</p>
+
+    <form id="contactForm" class="contact-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Full Name*</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address*</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email..." required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone">Phone Number*</label>
+          <input type="tel" id="phone" name="phone" placeholder="Your Phone Number..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Type Of Service*</label>
+          <select id="service" name="service" required>
+            <option value="">Type Of Service</option>
+            <option value="shipping">Shipping</option>
+            <option value="logistics">Logistics</option>
+            <option value="delivery">Delivery</option>
+            <option value="customs">Customs Clearance</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="message">Message*</label>
+        <textarea id="message" name="message" placeholder="Type your message here..." required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="delivery.html">Delivery</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h3>Contact Information</h3>
+      <p><strong>Address:</strong><br>
+      Biz Square<br>
+      Business District<br>
+      Chh.Sambhajinagar, Maharashtra 431001<br>
+      India</p>
+      <p><strong>Email:</strong><br>
+      <a href="mailto:info@shridharexporthub.com">info@shridharexporthub.com</a></p>
+      <p><strong>Phone:</strong><br>
+      <a href="tel:+91-9975151401">+91-9975151401</a></p>
+    </div>
+    <div class="footer-section">
+      <h3>Business Hours</h3>
+      <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+      Saturday: 9:00 AM - 2:00 PM<br>
+      Sunday: Closed</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 ExpoHub. All rights reserved.<br>
+    Designed by Shridhar Bokil.
+  </div>
+</footer>
+<script src="script.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
